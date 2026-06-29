@@ -1,0 +1,4920 @@
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-04-29",
+  "identificacaoCarga": "369-98445491",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 730.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 53
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-04-29",
+  "identificacaoCarga": "369-98445454",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 927.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-01",
+  "identificacaoCarga": "145-99935555",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1252.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 86
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-04-29",
+  "identificacaoCarga": "992-10642881",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1093.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-04-29",
+  "identificacaoCarga": "992-10642892",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1113.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98362950",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 634,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 31
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98361804",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 851,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 46
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98362961",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 731,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98362972",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 692.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98445524",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 588,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 30
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "577-11247585",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1068,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "577-11247596",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1002.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-04",
+  "identificacaoCarga": "992-10642951",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1095,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-06",
+  "identificacaoCarga": "992-10642962",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1193,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "992-18118284",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1391,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98445616",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1151,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 63
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-03",
+  "identificacaoCarga": "369-98445513",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 989.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 69
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-06",
+  "identificacaoCarga": "577-11187352",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1072.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-04",
+  "identificacaoCarga": "045-12854494",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1094,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "045-12854505",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1251,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-06",
+  "identificacaoCarga": "992-10642973",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1173,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-06",
+  "identificacaoCarga": "992-18118273",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1362,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "577-11247600",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1082,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "577-11247611",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1109.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "369-99407906",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1707,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 82
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-05",
+  "identificacaoCarga": "369-99407910",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1767.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 76
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "369-99409085",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1797.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-08",
+  "identificacaoCarga": "577-11187374",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1024,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "992-10642984",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1115.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "992-10643006",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1115.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "992-10643043",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1194.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-08",
+  "identificacaoCarga": "045-12854520",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1225.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-09",
+  "identificacaoCarga": "992-10643065",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1269,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "369-99407965",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1647,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 96
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-09",
+  "identificacaoCarga": "045-20141192",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1023,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 28
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-07",
+  "identificacaoCarga": "992-18118262",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1544.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 41
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-09",
+  "identificacaoCarga": "992-10643054",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1206,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "577-11247972",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1172,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "577-11247961",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1006,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "992-10643080",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1224.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "992-10643091",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1154,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-09",
+  "identificacaoCarga": "369-99405924",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1738,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 79
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-09",
+  "identificacaoCarga": "369-99405935",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1743.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 74
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-10",
+  "identificacaoCarga": "369-98362891",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1124.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 64
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-10",
+  "identificacaoCarga": "369-98355320",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 871.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 47
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-10",
+  "identificacaoCarga": "369-98355331",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 900,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "045-12854531",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1050,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-12",
+  "identificacaoCarga": "992-10643113",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1200,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-12",
+  "identificacaoCarga": "992-10643102",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1205,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-10",
+  "identificacaoCarga": "369-99405994",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1675,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 74
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-10",
+  "identificacaoCarga": "369-99405983",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1806,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98355401",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 984.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98445826",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1157.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-08",
+  "identificacaoCarga": "145-99938005",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1241,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 88
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "577-11187385",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 985,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-12",
+  "identificacaoCarga": "045-12854542",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1358,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "577-11247983",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1150.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "577-11247994",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1062.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98363440",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 729,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 37
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98445734",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 722.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 39
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98445826",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1157.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-11",
+  "identificacaoCarga": "369-98445863",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 989.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "992-10643124",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1127.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "992-10643135",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1203,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "369-99406845",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1775.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "369-99406856",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1693.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "369-98445900",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 605,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 32
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "369-98445841",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1136,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "369-98445896",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 922.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "145-99936896",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1212,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 90
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "145-99873524",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1213.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 96
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "577-11187396",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1040.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "992-10643183",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1257,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "992-10643194",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1222,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "045-12854564",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1161,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "992-10643205",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1064.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "369-99406926",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1732.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 87
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "369-99406930",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1731.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 72
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-13",
+  "identificacaoCarga": "992-10868185",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1385,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "992-10868174",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1470,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 39
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "369-97844191",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 635,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "369-97844224",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 860,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 45
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "369-97844202",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 790.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 38
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "369-97844213",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 614,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 32
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-14",
+  "identificacaoCarga": "992-10643172",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1232.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "992-10643216",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1078,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "992-10643220",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1149.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "992-10643231",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1212.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "045-12854575",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1121.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "369-99406985",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1682,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 78
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "369-99406996",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1773.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-16",
+  "identificacaoCarga": "045-20138845",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1209,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 35
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-17",
+  "identificacaoCarga": "369-98362902",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 506.50,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 48
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "992-10643242",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1153.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "992-10643253",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1006.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "729-94053046",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2223,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "369-99406333",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1730.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 86
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "369-99406322",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1671.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "992-10868163",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 373,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 9
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-15",
+  "identificacaoCarga": "992-10868163",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1076.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 27
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "145-99938311",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 442.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 40
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "992-16943021",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1050,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "992-10642855",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1119.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "729-94053050",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2215.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "145-99938193",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 659,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "369-98445944",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 472.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 64
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "369-98363473",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1258.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 76
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "369-98446025",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1273.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "369-98445955",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1111,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "369-99900286",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1132.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "369-99900290",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1134.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 52
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-19",
+  "identificacaoCarga": "369-99900301",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1384,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 55
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-20",
+  "identificacaoCarga": "369-98446073",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 313,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 56
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-21",
+  "identificacaoCarga": "045-12854590",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1102.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "577-11233154",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1810,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-22",
+  "identificacaoCarga": "045-12854601",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 978,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "729-94053072",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2146.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "729-94052792",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2156,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "369-99406215",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1747,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 75
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "369-99413753",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1783.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 91
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-21",
+  "identificacaoCarga": "369-99900404",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1125,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-22",
+  "identificacaoCarga": "369-99900393",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1227,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 55
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-21",
+  "identificacaoCarga": "369-99900345",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1102,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 57
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-24",
+  "identificacaoCarga": "369-98370613",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1106.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 53
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-24",
+  "identificacaoCarga": "369-98370602",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 885,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-22",
+  "identificacaoCarga": "992-10867931",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1949.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-23",
+  "identificacaoCarga": "045-20140724",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1750,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 48
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "992-10643474",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1023,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "992-10643485",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1109.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-24",
+  "identificacaoCarga": "369-99413775",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1719.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 85
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-24",
+  "identificacaoCarga": "369-99413764",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1668.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 73
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-25",
+  "identificacaoCarga": "369-98446213",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1404.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 83
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-25",
+  "identificacaoCarga": "369-99416166",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1451,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 73
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-24",
+  "identificacaoCarga": "369-98362913",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 917.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "577-11278621",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1988.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "729-94053201",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1123,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "729-94053330",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1170.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98370856",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 592.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 26
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98370845",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 707.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 31
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98370322",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1211,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 70
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98370311",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1409.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 111
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "577-11278632",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1810,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "992-10643496",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1101.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "992-10643500",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1124,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "729-94053212",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1140,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "729-90365914",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1138,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "729-90367605",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1164,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-28",
+  "identificacaoCarga": "577-11278643",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1888,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-99901981",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 897,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 41
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-99902003",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1245.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 64
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-99901992",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1444.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98371136",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 744.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "369-98371140",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 947.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98371254",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 609,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 34
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98446143",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1289.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 65
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98371243",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1335,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 73
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98370333",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1955.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 130
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98370495",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1335.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-98370985",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1684.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 121
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-28",
+  "identificacaoCarga": "992-10643511",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1112,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-28",
+  "identificacaoCarga": "992-10643522",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1138.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-28",
+  "identificacaoCarga": "045-12854634",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1109,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-29",
+  "identificacaoCarga": "577-11278654",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1939.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-29",
+  "identificacaoCarga": "045-12854645",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1093,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-29",
+  "identificacaoCarga": "045-20203702",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2080.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 84
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-18",
+  "identificacaoCarga": "992-10867975",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1488,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-26",
+  "identificacaoCarga": "992-10867673",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1235,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 32
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "992-10867662",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 2174,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "729-94053245",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1013,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "729-94053234",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1025.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "729-93427891",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1101.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-28",
+  "identificacaoCarga": "992-10867651",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1238,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 31
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-27",
+  "identificacaoCarga": "369-99416144",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1506,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 87
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-29",
+  "identificacaoCarga": "145-99938565",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1088.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 92
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-22",
+  "identificacaoCarga": "145-99938204",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1094.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 93
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "992-10643533",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1042.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "992-10643544",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1105.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "992-10643555",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 990,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "992-10643566",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1118.00,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "045-12855846",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1024.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-98370506",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1152,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 78
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-99416262",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 879.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 39
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-31",
+  "identificacaoCarga": "369-98371744",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1077.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-05-31",
+  "identificacaoCarga": "369-98370344",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1433,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 122
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "729-94054063",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1040,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-99416225",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1229.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 65
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-99416251",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 865,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-98371851",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 757,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 34
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-98371840",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 989,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 44
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "577-11278665",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1946.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "992-10643570",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1048,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "992-10643581",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1216,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "045-12855850",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1059.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "045-14249664",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 3326.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 126
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-98728604",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1120.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "369-98729315",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1097,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 63
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "369-99717063",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 846,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 43
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "369-99717052",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 743.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 39
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-05-30",
+  "identificacaoCarga": "045-20205430",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1154,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 30
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "992-10872433",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1906,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "729-94053256",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1133.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-02",
+  "identificacaoCarga": "729-94053260",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1129.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "992-10643603",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1141.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "729-94053271",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1140,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "729-94053223",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1028.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "992-10643614",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 930.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "045-14248091",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1040.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728965",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1071,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728976",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1192.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 61
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728932",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1099.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728895",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1132,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728910",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1200,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 55
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728906",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1115,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728921",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1084,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728943",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1247,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 56
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-98728954",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1105,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "992-10643592",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1073,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "045-14248091",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1045.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-06",
+  "identificacaoCarga": "729-94053293",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1094.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-06",
+  "identificacaoCarga": "729-94053304",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1049,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "172-02917316",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1845.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 100
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "172-02102074",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1730,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "172-03347503",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1774,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "10257602000182",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "13781209814",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "172-02917854",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1708.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 77
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "992-10872422",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1675,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 48
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "992-10872540",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1154,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 30
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-04",
+  "identificacaoCarga": "992-10872536",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1840,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 48
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-99416295",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 719,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 36
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-03",
+  "identificacaoCarga": "369-99416306",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 738,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 37
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "369-99718636",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 818,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 44
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "369-99717494",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1074,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-07",
+  "identificacaoCarga": "369-99718570",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1179,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 82
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "045-12855872",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1081.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "045-12856130",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1086.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "992-10643356",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1100,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "992-10643360",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1165,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "369-99718625",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 993,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 52
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-07",
+  "identificacaoCarga": "369-98371416",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 811.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 43
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-07",
+  "identificacaoCarga": "369-99718581",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 785.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 43
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-09",
+  "identificacaoCarga": "992-10643371",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1113,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-09",
+  "identificacaoCarga": "992-10643382",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1081.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "045-20712742",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1917,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 54
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "369-99416424",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1445.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 86
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-01",
+  "identificacaoCarga": "145-99943885",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1346,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 104
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-08",
+  "identificacaoCarga": "045-12855883",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1036.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-11",
+  "identificacaoCarga": "577-11278702",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1886,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 80
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-10",
+  "identificacaoCarga": "992-10643662",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 985,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "39844391000166",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "49800587870",
+  "dataEmissao": "2026-06-10",
+  "identificacaoCarga": "992-10643673",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1142,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 42
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14809233",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 815.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 43
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14809222",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1001,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14809266",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1012,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 79
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14808441",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1063.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 76
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14808500",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 824,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 50
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14808496",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 509,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 29
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14808485",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 527.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 26
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-10",
+  "identificacaoCarga": "045-20712731",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1190.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 30
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-10",
+  "identificacaoCarga": "992-10872282",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1179.5,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 30
+}
+
+{
+  "cnpjRecebedor": "73939449000193",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "31828464856",
+  "dataEmissao": "2026-06-05",
+  "identificacaoCarga": "992-10872525",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1887,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 51
+}
+
+{
+  "cnpjRecebedor": "42446277000192",
+  "cnpjResponsavelArquivo": "",
+  "cnpjResponsavelEntregaIntermediaria": "14522178000107",
+  "cpfRecebedor": "36170919892",
+  "dataEmissao": "2026-06-12",
+  "identificacaoCarga": "865-14808474",
+  "motivoEntregaIntermediaria": "REMESSA_EXPRESSA",
+  "numeroDTA": "",
+  "observacoes": "",
+  "pesoEntrega": 1033.12,
+  "recintoAduaneiro": "8921101",
+  "tipoCarga": "740",
+  "tipoDTA": "",
+  "tipoRecebedor": "OPERADOR_REMESSA_EXPRESSA",
+  "unidadeRFB": "0817700",
+  "volumeEntrega": 81
+}
